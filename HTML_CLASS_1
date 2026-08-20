@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee</title>
+    </head>
+
+<body>
+    <center><h1 style = "text-align: center;">Employee Management System</h1></head></center><br>
+    
+    <center><button style = "background-color : rgb(54, 99, 224); border: none; border-radius: 8px; width: 200px; height: 40px; font-size: 15px;"><font style = "color: white;"><a href = "https://www.google.com/" style = "text-decoration: none; color : inherit";>Add Employee</a></font></button></center><br>
+    <center><button style = "background-color : rgb(54, 99, 224); border: none; border-radius: 8px; width: 200px; height: 40px; font-size: 15px;"><font style = "color: white;"><a href = "https://www.google.com/" style = "text-decoration: none; color : inherit";>View Employee</a></font></button></center><br>
+    <center><button style = "background-color : rgb(54, 99, 224); border: none; border-radius: 8px; width: 200px; height: 40px; font-size: 15px;"><font style = "color: white;"><a href = "https://www.google.com/" style = "text-decoration: none; color : inherit";>Update Employee</a></font></button></center><br>
+    <center><button style = "background-color : rgb(54, 99, 224); border: none; border-radius: 8px; width: 200px; height: 40px; font-size: 15px;"><font style = "color: white;"><a href = "https://www.google.com/" style = "text-decoration: none; color : inherit";>Delete Employee</a></font></button></center><br>
+    <center><button style = "background-color : rgb(54, 99, 224); border: none; border-radius: 8px; width: 200px; height: 40px; font-size: 15px;"><font style = "color: white;"><a href = "https://www.google.com/" style = "text-decoration: none; color : inherit";>Test DB Connection</a></font></button></center><br>
+</head>
+</body>
+</html>
